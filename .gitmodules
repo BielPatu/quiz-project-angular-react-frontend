@@ -1,0 +1,3 @@
+[submodule "quiz-project-backend"]
+	path = quiz-project-backend
+	url = https://github.com/BielPatu/quiz-project-backend
